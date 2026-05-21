@@ -9,7 +9,15 @@ function App() {
         className="p-3 border-bottom"
         style={{ backgroundColor: "#f97316" }}
       >
-        <h1 className="text-center mt-5" style={{ fontWeight: "800" }}>
+        <h1
+          className="text-center"
+          style={{
+            fontWeight: "800",
+            marginTop: "30px",
+            marginBottom: "30px",
+            color: "#fff8f0",
+          }}
+        >
           Vítejte, jaké sou dnes plány!
         </h1>
       </header>
