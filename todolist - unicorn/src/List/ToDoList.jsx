@@ -8,6 +8,7 @@ function ToDoList() {
   ]);
 
   const [text, setText] = useState("");
+  const [nazev, setNazev] = useState("Moje úkoly");
 
   return (
     <div
@@ -19,9 +20,20 @@ function ToDoList() {
         borderRadius: "12px",
       }}
     >
-      <h1 className="mb-4" style={{ color: "#fff8f0", fontWeight: "700" }}>
-        Moje úkoly
-      </h1>
+      <input
+        value={nazev}
+        onChange={(e) => setNazev(e.target.value)}
+        style={{
+          color: "#fff8f0",
+          fontWeight: "700",
+          fontSize: "2rem",
+          background: "transparent",
+          border: "none",
+          outline: "none",
+          marginBottom: "1rem",
+          width: "100%",
+        }}
+      />
 
       <div className="input-group mb-4">
         <input
